@@ -21,7 +21,7 @@ class EmployeeController extends Controller
      */
     public function index(Request $request)
     {
-        $employees = Employee::all();
+        
         $search = trim((string) $request->input('search', ''));
 
         $employees = Employee::when($search !== '', function ($query) use ($search) {
