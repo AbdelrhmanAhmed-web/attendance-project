@@ -8,6 +8,7 @@ use App\Http\Controllers\EmployeeController;
 Route::get('/', function () {
     return auth()->check() ? redirect('/employees') : redirect()->route('login');
 });
+Route::view('/report', 'report');
 
 Route::get('/login',[AuthController::class,'showLogin'])->name('login')->middleware('guest');
 Route::post('/login', [AuthController::class, 'login'])->middleware('guest');

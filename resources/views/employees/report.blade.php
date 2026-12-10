@@ -33,23 +33,23 @@
         <div class="alert alert-info text-center">Choose a start date and an end date, then press Submit to view the report.</div>
         <form method="POST" action="{{ route('report_date', $employee->pin) }}" class="row g-3 align-items-end">
             @csrf
-        <div class="col-md-3">
-            <label for="start_date" class="form-label">Start date</label>
-            <input type="date" class="form-control" id="start_date" name="start_date"
-                    value="{{ request('start_date') }}">
-        </div>
+            <div class="col-md-3">
+                <label for="start_date" class="form-label">Start date</label>
+                <input type="date" class="form-control" id="start_date" name="start_date"
+                        value="{{ request('start_date') }}">
+            </div>
 
-        <div class="col-md-3">
-            <label for="end_date" class="form-label">End date</label>
-            <input type="date" class="form-control" id="end_date" name="end_date"
-                    value="{{ request('end_date') }}">
-        </div>
+            <div class="col-md-3">
+                <label for="end_date" class="form-label">End date</label>
+                <input type="date" class="form-control" id="end_date" name="end_date"
+                        value="{{ request('end_date') }}">
+            </div>
 
-        <div class="col-auto d-flex gap-2">
-            <button type="submit" class="btn btn-primary">Submit</button>
-            <a href="{{ route('employees_report', $employee->pin) }}" class="btn btn-outline-secondary">Reset</a>
-        </div>
-    </form>
+            <div class="col-auto d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Submit</button>
+                <a href="{{ route('employees_report', $employee->pin) }}" class="btn btn-outline-secondary">Reset</a>
+            </div>
+        </form>
     </div>
 
     @if ($errors->any())

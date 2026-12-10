@@ -516,7 +516,7 @@ class EmployeeController extends Controller
                 'bouns_amount' => $bouns_amount,
                 'total_salary_after_every_thing' => $total_salary_after_every_thing,]
                 ),
-            "salary-{$employee->pin}.xlsx"
+            "salary-{$employee->pin},{$data['start_date']}--{$data['end_date']}.xlsx"
         );
     }
 

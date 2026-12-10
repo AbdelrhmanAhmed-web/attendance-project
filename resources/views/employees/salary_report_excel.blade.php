@@ -15,11 +15,7 @@
 </head>
 <body>
     <h2>Salary Report</h2>
-    <div class="meta">
-        Employee: <strong>{{ $employee->pin }}</strong> |
-        Base Salary: <strong>{{ $employee->salary }} SR</strong><br>
-        From: <strong>{{ $startDate }}</strong> -- To: <strong>{{ $endDate }}</strong>
-    </div>
+    
 
     <table>
         <thead>
